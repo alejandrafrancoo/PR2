@@ -1,1 +1,1 @@
-print("No hago nada")
+print("No se hace nada")
